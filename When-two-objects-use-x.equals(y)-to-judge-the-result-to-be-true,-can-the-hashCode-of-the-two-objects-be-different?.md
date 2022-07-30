@@ -135,7 +135,3 @@ So be sure to remember that the equals () and hashCode () methods should go hand
 So be sure to remember that the equals () and hashCode () methods should go hand in hand.
 So be sure to remember that the equals () and hashCode () methods should go hand in hand.
 
-———————————————
-Original author: zhaozhangxiao
-From the link: https://learnku.com/articles/59649
-Copyright notice: The copyright belongs to the author. For commercial reprints, please contact the author for authorization. For non-commercial reprints, please keep the above author information and original link.
